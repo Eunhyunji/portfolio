@@ -1,0 +1,38 @@
+/* Contact */
+.contact {
+  padding: 100px 50px;
+  background: #111;
+}
+.contact h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  text-align: center;
+}
+.contact form {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.contact input,
+.contact textarea {
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: #222;
+  color: #fff;
+  resize: none;
+}
+.contact button {
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background: #ff6b6b;
+  color: #fff;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.contact button:hover {
+  background: #ff4757;
+}

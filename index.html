@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HYUN JI PORTFOLIO</title>
+
+    <link rel="stylesheet" href="css/portfolio.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+    <script src="js/portfolio.js" defer></script>
+    <script src="js/cursorEffect.js" defer></script>
+    <script src="js/intro.js" defer></script>
+  </head>
+  <body>
+    <!-- ===== Intro overlay ===== -->
+    <div id="intro" class="intro-overlay">
+      <div class="intro-inner">
+        <video
+          id="introVideo"
+          class="intro-video"
+          playsinline
+          muted
+          autoplay
+          preload="auto"
+          src="video/intro.mp4"
+        ></video>
+        <div class="progress"><i id="progressBar"></i></div>
+      </div>
+    </div>
+
+    <!-- ===== 실제 사이트 메인 ===== -->
+    <main id="siteContent" style="visibility: hidden">
+      <h1 style="padding: 3rem; text-align: center; color: white"></h1>
+    </main>
+
+    <!-- 마우스 커서 -->
+    <div id="cursor"></div>
+
+    <!-- 헤더 영역 -->
+    <header class="header">
+      <div class="logo">디자인 연구소</div>
+      <nav>
+        <a href="profile.html">Profile</a>
+        <a href="work.html">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- Hero 영역 -->
+    <section class="hero">
+      <div class="section-inner"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2025 [은현지]. All Rights Reserved.</p>
+      <a href="#">Instagram</a>
+      <a href="#">LinkedIn</a>
+      <a href="#">YouTube</a>
+    </footer>
+  </body>
+</html>
